@@ -1,0 +1,11 @@
+Anchor is the AI compliance copilot for the 100,000-plus Australian firms being pulled into AML/CTF and stronger privacy obligations from July 1, 2026.
+
+These are not banks with compliance teams. They are sole-practitioner solicitors, conveyancers, accountants, real-estate agents and jewellers who are suddenly expected to write AML programs, risk-rate clients, run customer due diligence, manage privacy controls and keep defensible records for years. Today, their options are static templates, consultants or enterprise software they cannot afford.
+
+Anchor turns that burden into a guided workflow. A firm signs up, completes one structured intake and Anchor generates its AML/CTF program, Privacy Policy, data map and client risk procedures. Then it keeps working: risk-rating clients, drafting suspicious matter and breach reports, logging every decision and exporting workpapers when the firm needs proof.
+
+The Solana layer is the long-term moat. Every KYC or CDD event can create a privacy-preserving attestation, so the same client does not need to be verified from scratch by every solicitor, accountant and real-estate agent they work with. Sensitive data stays off-chain. The proof becomes reusable.
+
+The wedge is urgent compliance. The product becomes a shared trust network for regulated firms.
+
+I can ship the MVP in 14 days: Next.js, Neon, Clerk, Stripe, Claude and Solana attestations. The grant helps turn a deadline-driven SaaS product into reusable compliance infrastructure.
